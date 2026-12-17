@@ -26,7 +26,7 @@ typedef vector<string> vs;
 typedef vector<bool> vb;
 typedef vector<pii> vii;
 typedef vector<pll> vll;
-// #include<ext/pb_ds/assoc_container.hpp>
+// #include<ext/pb_ds/assoc_container.hpp> // Poner arriba de #define int long long si lo hay
 // using namespace __gnu_pbds;
 // using indexed_set = tree<int, null_type, less<int>, rb_tree_tag, tree_order_statistics_node_update>;
 

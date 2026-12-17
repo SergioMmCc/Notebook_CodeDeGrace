@@ -64,7 +64,7 @@ void solver(){
     ll ans = 0;
     forlr(mask,7,lim-1){
         int cnt =__builtin_popcount(mask), fst = __builtin_ctz(mask);
-        if(cnt == 3) continue;
+        if(cnt >= 2) continue;
         for0(i,n){
             if(fst == i) continue;
             

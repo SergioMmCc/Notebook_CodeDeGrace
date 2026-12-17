@@ -49,7 +49,7 @@ El número de tuplas de $k$ números $x_1 + x_2 + ... + x_k$ cuya suma es igual 
 - Si los números deben ser no negativos: $\binom{n+k-1}{n}$
 - Si dan lower bounds $x_i \ge a_i$, se halla $n' = n - \sum_{i=1}^{k} a_i$ y se calcula: $\binom{n'+k-1}{n'}$
 - Si dan un upper bound $x_i \le a$: $\sum_{i=0}^{k} (-1)^i\binom{k}{i}\binom{n+k-1-(a+1)i}{k-1}$ (Tener en cuenta que un coeficiente binomial es igual a 0 si su parte superior es negativa)
-- Si me dan upper_bounds $x_i \le a_i$, se halla el resultado sin restricciones y con inclusión-exclusión se restan los casos donde $x_i \ge a_i$
+- Si me dan upper_bounds $x_i \le a_i$, se halla el resultado sin restricciones y con inclusión-exclusión se restan los casos donde $x_i \gt a_i$
 
 El número de tuplas de $k$ números $x_1 + x_2 + ... + x_k$ cuya suma es menor o igual a $n$: $\binom{n+k}{k}$
 
