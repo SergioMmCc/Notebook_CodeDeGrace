@@ -39,6 +39,14 @@ $$\sum_{k=1}^{n} k\binom{n}{k} = n \cdot 2^{n-1}$$
 - **Conexión con Fibonacci:**
 $$\sum_{k=0}^{n} \binom{n-k}{k} = F_{n+1}$$
 
+- **Suma alternada (binomio de Newton con $x=-1$):**
+
+  $$\sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0 \quad (n \ge 1)$$
+
+  Se obtiene de $(1+x)^n = \sum_{k=0}^{n}\binom{n}{k}x^k$ evaluando en $x=-1$. Equivalentemente, $\sum_{k=1}^{n} (-1)^{k+1}\binom{n}{k} = 1$.
+
+  **Utilidad en inclusión-exclusión:** si un objeto cumple exactamente $m \ge 1$ de las propiedades que se están contando, entonces en el término de tamaño $k$ se cuenta $\binom{m}{k}$ veces (una por cada subconjunto de $k$ propiedades que cumple), y su contribución neta es $\sum_{k=1}^{m}(-1)^{k+1}\binom{m}{k} = 1$. Por eso cada objeto con al menos una propiedad queda contado exactamente una vez, y los que no cumplen ninguna nunca se cuentan. Esta es la justificación de la fórmula de "al menos uno": $|A_1 \cup \dots \cup A_n| = \sum_{k\ge1}(-1)^{k+1}\sum_{|S|=k}|\cap_{i \in S} A_i|$.
+
 El número de caminos de $(0, 0)$ hacia $(a, b)$, donde cada paso se da al norte o al este: $\binom{a+b}{a}$.
 
 El número de formas de pintar $n$ objetos con $r$ colores si cada color debe ser utilizado al menos una vez: $\sum_{k=0}^{r}\binom{r}{k}(-1)^{r-k}k^n$ o $\sum_{k=0}^{r}\binom{r}{r-k}(-1)^k(r-k)^n$
